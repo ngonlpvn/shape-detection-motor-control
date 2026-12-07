@@ -1,0 +1,7 @@
+train: datasets/shapes/images/train
+val: datasets/shapes/images/val
+
+names:
+  0: hinh_vuong
+  1: hinh_tru
+  2: hinh_tron
